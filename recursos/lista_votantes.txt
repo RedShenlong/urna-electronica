@@ -1,0 +1,11 @@
+# Lista de votantes que carga el administrador: dni;nombre
+21234567R;Antonio López
+22469134C;Luis Martínez
+23703701Q;Pablo Ortega
+24938268N;Javier Sánchez
+26172835P;Lucía Fernández
+27407402G;David Lozano
+28641969T;Elena Navarro
+29876536L;Marta Gil
+31111103S;Carmen Ruiz
+32345670B;Sergio Molina

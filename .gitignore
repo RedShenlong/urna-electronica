@@ -1,0 +1,4 @@
+# Se genera al votar (incluye datos/claves_kyber/ con claves privadas de la exposición)
+datos/
+__pycache__/
+.venv/
